@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tidewater — Coastal Stays</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <img src="assets/icon-wave.svg" alt="" width="28" height="28" class="brand-icon">
+        <span class="brand-name">Tidewater</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="hamburger" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#stays">Stays</a>
+        <a href="#trips">Trips</a>
+        <a href="#journal">Journal</a>
+        <a href="#about">About</a>
+        <a href="#stays" class="mobile-nav-cta">Book now</a>
+      </nav>
+
+      <a href="#stays" class="btn btn-navy header-cta">Book now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="hero-eyebrow">COASTAL STAYS &middot; SINCE 2014</p>
+          <h1 class="hero-title">Slow mornings by the sea</h1>
+          <p class="hero-subtitle">
+            Handpicked cottages, harbor-side rooms and quiet coves, an hour from anywhere busy.
+          </p>
+          <div class="hero-actions">
+            <a href="#stays" class="btn btn-coral">Find a stay</a>
+            <a href="#journal" class="btn btn-outline">Watch film</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="search-section" aria-label="Search stays">
+      <div class="container">
+        <form class="search-bar" action="#stays" method="get">
+          <div class="search-field">
+            <label for="search-where">WHERE</label>
+            <input id="search-where" name="where" type="text" value="Harbor Cove" autocomplete="off">
+          </div>
+          <div class="search-field">
+            <label for="search-when">WHEN</label>
+            <input id="search-when" name="when" type="text" value="12 – 16 Jun" autocomplete="off">
+          </div>
+          <div class="search-field">
+            <label for="search-guests">GUESTS</label>
+            <input id="search-guests" name="guests" type="text" value="2 adults" autocomplete="off">
+          </div>
+          <button type="submit" class="btn btn-navy search-submit">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="stays" class="destinations">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title">Where to next</h2>
+          <p class="section-subtitle">Three coasts, three moods.</p>
+        </header>
+
+        <div class="cards-grid">
+          <article class="stay-card">
+            <div class="card-media">
+              <img src="assets/card-cove.jpg" alt="Sailboat drifting across calm turquoise water at Sandy Cove" loading="lazy">
+              <span class="card-badge">Popular</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Sandy Cove</h3>
+              <p class="card-desc">A sheltered beach with calm, warm water.</p>
+              <div class="card-footer">
+                <span class="card-price">From $140 / night</span>
+                <a href="#stays" class="card-link">View stay &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="stay-card">
+            <div class="card-media">
+              <img src="assets/card-harbor.jpg" alt="Colorful waterfront cottages at Harbor Town under sunset skies" loading="lazy">
+              <span class="card-badge">New</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Harbor Town</h3>
+              <p class="card-desc">Painted houses, fish markets and late dinners.</p>
+              <div class="card-footer">
+                <span class="card-price">From $120 / night</span>
+                <a href="#stays" class="card-link">View stay &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="stay-card">
+            <div class="card-media">
+              <img src="assets/card-cliff.jpg" alt="Winding coastal footpath over green cliffs above the sea" loading="lazy">
+              <span class="card-badge">Family</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Cliff Trail</h3>
+              <p class="card-desc">Clifftop paths and sea-view cabins.</p>
+              <div class="card-footer">
+                <span class="card-price">From $165 / night</span>
+                <a href="#stays" class="card-link">View stay &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="trips" class="partners">
+      <div class="container">
+        <h2 class="partners-title">Trusted by travel partners</h2>
+        <ul class="partners-grid">
+          <li class="partner-card">
+            <img src="assets/logo-northwind.png" alt="Northwind Air">
+          </li>
+          <li class="partner-card">
+            <img src="assets/logo-pier9.png" alt="Pier 9">
+          </li>
+          <li class="partner-card">
+            <img src="assets/logo-oyster.png" alt="Oyster &amp; Co">
+          </li>
+          <li class="partner-card">
+            <img src="assets/logo-kelp.png" alt="Kelp">
+          </li>
+          <li class="partner-card">
+            <img src="assets/logo-harbor.png" alt="Harbor Bank">
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="journal" class="gallery">
+      <div class="container">
+        <h2 class="section-title gallery-heading">Moments from the coast</h2>
+
+        <div class="gallery-grid">
+          <figure class="gallery-tile tile-dawn">
+            <img src="assets/gallery-dawn.jpg" alt="Sunrise reflection over calm water with a small sailboat" loading="lazy">
+            <figcaption class="tile-caption">Dawn swim</figcaption>
+          </figure>
+
+          <figure class="gallery-tile tile-light">
+            <img src="assets/gallery-light.jpg" alt="Red-and-white striped lighthouse overlooking the sea at dusk" loading="lazy">
+            <figcaption class="tile-caption">Lighthouse walk</figcaption>
+          </figure>
+
+          <figure class="gallery-tile tile-beach">
+            <img src="assets/gallery-beach.jpg" alt="Sunlit sandy shore with colorful beach umbrellas" loading="lazy">
+            <figcaption class="tile-caption">Beach day</figcaption>
+          </figure>
+
+          <figure class="gallery-tile tile-poster">
+            <img src="assets/poster.png" alt="Summer on the Coast — Tidewater Print" loading="lazy">
+          </figure>
+
+          <figure class="gallery-tile tile-harbor">
+            <img src="assets/gallery-harbor.jpg" alt="Harbor waterfront houses illuminated at twilight" loading="lazy">
+            <figcaption class="tile-caption">Harbor lights</figcaption>
+          </figure>
+
+          <figure class="gallery-tile tile-hills">
+            <img src="assets/gallery-hills.jpg" alt="Misty green coastal hills under a pale morning sun" loading="lazy">
+            <figcaption class="tile-caption">Quiet hills</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="about" class="site-footer">
+    <div class="container footer-inner">
+      <a href="#" class="footer-brand">Tidewater</a>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#stays">Stays</a>
+        <a href="#trips">Trips</a>
+        <a href="#journal">Journal</a>
+        <a href="#about">About</a>
+        <a href="#about">Contact</a>
+      </nav>
+      <p class="footer-copy">&copy; 2026 Tidewater</p>
+    </div>
+  </footer>
+
+  <a href="#stays" class="mobile-fab">Book now</a>
+</body>
+</html>
